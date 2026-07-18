@@ -1,13 +1,13 @@
 {
   "files": {
     "main.css": "/weather-forecast-app/static/css/main.9c2299aa.css",
-    "main.js": "/weather-forecast-app/static/js/main.2fd2ec25.js",
+    "main.js": "/weather-forecast-app/static/js/main.9e93ccd9.js",
     "index.html": "/weather-forecast-app/index.html",
     "main.9c2299aa.css.map": "/weather-forecast-app/static/css/main.9c2299aa.css.map",
-    "main.2fd2ec25.js.map": "/weather-forecast-app/static/js/main.2fd2ec25.js.map"
+    "main.9e93ccd9.js.map": "/weather-forecast-app/static/js/main.9e93ccd9.js.map"
   },
   "entrypoints": [
     "static/css/main.9c2299aa.css",
-    "static/js/main.2fd2ec25.js"
+    "static/js/main.9e93ccd9.js"
   ]
 }
