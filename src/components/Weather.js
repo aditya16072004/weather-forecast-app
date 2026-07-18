@@ -167,9 +167,10 @@ function Weather() {
           <div className="forecast-card" key={item.dt}>
             <h3>
               {new Date(item.dt_txt).toLocaleDateString("en-IN", {
-                day: "numeric",
-                month: "short",
-              })}
+  day: "numeric",
+  month: "long",
+  year: "numeric",
+})}
             </h3>
             <img
               src={`https://openweathermap.org/img/wn/${item.weather[0].icon}@2x.png`}
